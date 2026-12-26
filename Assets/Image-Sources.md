@@ -1,28 +1,36 @@
 # Image Sources and Rights
 
-This file records the provenance and reuse status of images considered for the article “Биология цивилизации — Дух, мастерство и единство”.
+Реестр изображений для эссе «Дух Руси: единство народа, мастерство руководителей и общая ответственность».
 
-## Policy
+## Авторская иллюстрация
 
-Do not publish a downloaded image until its exact Wikimedia Commons file page, author, license, and required attribution have been verified. A Special:FilePath URL is a delivery URL, not a license record. Keep attribution with the image and preserve the original source URL.
-
-## Images referenced by the current HTML
-
-| Local intended name | Current source filename | Rights status |
+| Файл | Происхождение | Права и статус |
 |---|---|---|
-| Minin-Pozharsky-Monument | Minin_and_Pozharsky_monument_in_Moscow.jpg | Exact source page not yet confirmed. Search found similarly named but different photographs; do not substitute silently. |
-| Battle-Of-Kulikovo | Battle_of_Kulikovo.jpg | Exact source page and license not verified. |
-| Yermak-Conquers-Siberia | Yermak_conquers_Siberia.jpg | Exact source page and license not verified. |
-| Peter-At-Poltava | Peter_the_Great_at_the_Battle_of_Poltava.jpg | Exact source page and license not verified. |
-| Alexander-Suvorov | Alexander_Suvorov_by_Joseph_Kreutzinger.jpg | A similarly named Commons portrait by Joseph Kreutzinger is identified as a faithful reproduction of a public-domain artwork. Exact match to the HTML source still needs confirmation. |
-| Mikhail-Kutuzov | George_Dawe_-_Mikhail_Kutuzov.jpg | Exact source page and license not verified. |
-| Leo-Tolstoy-1856 | Leo_Tolstoy_1856.jpg | A similarly titled 1856 portrait by Sergey Lvovich Levitsky appears on Commons; exact match and applicable rights statement need confirmation. |
-| Sevastopol-Panorama | Franz_Roubaud_-_Siege_of_Sevastopol_-_panorama.jpg | A similarly titled panorama by Franz Roubaud is listed under CC BY 3.0, but exact match to the HTML source is not confirmed. |
+| `Assets/Images/Historical-Unity-Hero.svg` | Создана специально для проекта в формате SVG; собирательный образ русской земли, города, природы и людей. | Оригинальная векторная иллюстрация; не копирует конкретную картину и не является историческим документом. |
 
-## Publication status
+## Исторические изображения, требующие проверки
 
-No third-party image is cleared for local redistribution solely on the basis of its Special:FilePath URL. The exact source files must be matched to their Commons file pages before copying them into this repository.
+В исходном HTML присутствовали внешние ссылки. Точные страницы файлов, совпадение изображений и условия повторного использования не подтверждены. До проверки эти изображения нельзя считать очищенными для локального распространения.
 
-## Technical target
+| Изображение | Исходное имя Commons | Статус |
+|---|---|---|
+| Памятник Минину и Пожарскому | `Minin_and_Pozharsky_monument_in_Moscow.jpg` | Точная страница и лицензия не подтверждены. |
+| Куликовская битва | `Battle_of_Kulikovo.jpg` | Точная страница и лицензия не подтверждены. |
+| Ермак в Сибири | `Yermak_conquers_Siberia.jpg` | Точная страница и лицензия не подтверждены. |
+| Пётр I при Полтаве | `Peter_the_Great_at_the_Battle_of_Poltava.jpg` | Точная страница и лицензия не подтверждены. |
+| Александр Суворов | `Alexander_Suvorov_by_Joseph_Kreutzinger.jpg` | Найден похожий портрет Kreutzinger с обозначением PD-Art; совпадение исходного файла не подтверждено. |
+| Михаил Кутузов | `George_Dawe_-_Mikhail_Kutuzov.jpg` | Точная страница и лицензия не подтверждены. |
+| Лев Толстой, 1856 | `Leo_Tolstoy_1856.jpg` | Найден похожий портрет Левицкого; совпадение и применимое правовое основание требуют проверки. |
+| Панорама обороны Севастополя | `Franz_Roubaud_-_Siege_of_Sevastopol_-_panorama.jpg` | Найден похожий файл с CC BY 3.0; совпадение исходного файла не подтверждено. |
 
-Once cleared, store optimized WebP derivatives under Assets/Images/, retain the source file where appropriate, and update the article to use relative paths. For each image, record author, source page, license URL, attribution text, and whether modifications were made.
+## Принципы
+
+1. В приоритете Public Domain / CC0.
+2. CC BY использовать только с указанием автора, источника, лицензии и изменений.
+3. Не использовать изображения с неопределённой лицензией.
+4. Исторические реконструкции ИИ маркировать как авторские иллюстрации, а не как документальные изображения.
+5. Для каждого локального файла сохранять точную страницу источника, автора, лицензию, текст атрибуции и сведения об изменениях.
+
+## Техническая реализация
+
+Изображения сайта размещаются в `Assets/Images/` и подключаются относительными путями. Не использовать Base64 в HTML.
